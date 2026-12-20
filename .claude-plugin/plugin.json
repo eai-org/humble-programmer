@@ -1,0 +1,9 @@
+{
+  "name": "humble-programmer",
+  "description": "Dijkstra's discipline for AI-assisted coding: think, build, check and retro skills, plus the mindset behind them",
+  "version": "0.1.0",
+  "author": {
+    "name": "Engineering in the Age of AI",
+    "url": "https://github.com/eai-org"
+  }
+}
