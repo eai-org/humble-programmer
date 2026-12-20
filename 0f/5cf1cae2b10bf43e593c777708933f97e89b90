@@ -1,0 +1,31 @@
+README.md
+  s_29478593d4f2bf::t_e4eb223de32886 1-204
+.claude-plugin/plugin.json
+  s_29478593d4f2bf::t_fd15109bfb27ca 1-9
+skills/dijkstra-retro/SKILL.md
+  s_29478593d4f2bf::t_2d0fdae5b42bf3 1-131
+skills/dijkstra-check/SKILL.md
+  s_29478593d4f2bf::t_d1b1d49ad0e9c7 1-104
+skills/dijkstra-think/SKILL.md
+  s_29478593d4f2bf::t_026e6f34adf295 1-105
+skills/dijkstra-build/SKILL.md
+  s_29478593d4f2bf::t_5a8e986d579fbb 1-127
+skills/dijkstra-mind/SKILL.md
+  s_29478593d4f2bf::t_01263e032ea434 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f5cf1cae2b10bf43e593c777708933f97e89b90",
+  "prompts": {},
+  "sessions": {
+    "s_29478593d4f2bf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "60299afa-fbfb-4ec8-9423-55d817bede8d",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "StefanosLignos <stefanos.lignos@bam.com>"
+    }
+  }
+}
